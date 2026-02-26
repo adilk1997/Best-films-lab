@@ -1,0 +1,48 @@
+.film-container {
+  padding: 35px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.film-img {
+  width: 75%;
+  max-width: 450px;
+}
+
+.usr-img {
+  width: 100%;
+  border-radius: var(--card-border-radius);
+}
+
+.film-details {
+  width: 98%;
+}
+
+.film-details h1 {
+  font-size: var(--font-xxl);
+  margin: 15px 0 3px;
+}
+
+.film-details h2 {
+  font-size: var(--font-xl);
+  margin: 0 0 10px;
+}
+
+.film-details p {
+  font-size: var(--font-reg);
+  margin: 5px 0;
+}
+
+@media only screen and (min-width: 768px) {
+  .film-container {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: start;
+  }
+
+  .film-img {
+    width: 30%;
+    margin-right: 25px;
+  }
+}
